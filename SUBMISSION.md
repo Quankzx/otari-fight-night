@@ -133,5 +133,5 @@ Reproduce: `TEAM=team.yml SEED=20261120 PRESET=medium ROWS=50 make fight` (Team 
 
 ## 4. Video
 
-- **Demo video (2m21s, Vietnamese narration with synced English subtitles, 1080p MP4):**
-  https://github.com/Quankzx/otari-fight-night/releases/download/v1.0-submission/otari-demo-en-sub.mp4
+- **Demo video (2m21s, Vietnamese narration with synced English subtitles, 1080p MP4 — YouTube Unlisted):**
+  https://youtu.be/kEBGokxvDlQ
